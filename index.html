@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Forms</h1>
+    <form id="formulario">
+        <div>
+            <label for="nm">Nombre:</label>
+            <input type="text" id="nombre" name="nm" required placeholder="Escribe tu nombre">
+        </div>
+
+        <div>
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo" required placeholder="Escribe tu correo">
+        </div>
+
+        <div>
+            <label for="pws">Contraseña:</label>
+            <input type="password" id="pws" name="pws" required>
+        </div>
+
+        <div>
+            <label for="telefono">Teléfono:</label>
+            <input type="number" id="telefono" name="telefono" required placeholder="8888-8888">
+        </div>
+
+        <div>
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha" name="fecha" max="2025-12-12" min="2025-11-21">
+        </div>
+
+        <div>
+            <label for="opciones">Opciones:</label>
+            <div class="option">
+                <label for="opciones1">Dólar</label>
+                <input type="radio" id="opcion1" name="opciones" value="dollar">
+            </div>
+
+            <div class="option">
+                <label for="opciones2">Colón</label>
+                <input type="radio" id="opcion2" name="opciones" value="colon">
+            </div>
+        </div>
+
+        <div>
+            <label for="pais">País</label>
+            <select name="pais" id="pais">
+                <option value="sv">El Salvador</option>
+                <option value="sv">Guatemala</option>
+                <option value="sv">Honduras</option>
+                <option value="sv">Nicaragua</option>
+                <option value="sv">Costa Rica</option>
+                <option value="sv">Panamá</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="archivo">Archivo:</label>
+            <input type="file" id="archivo" name="archivo">
+        </div>
+
+        <div>
+            <label for="checkbox">Opcion multiple</label>
+            <div class="option">
+                <label for="sabor">Fresa</label>
+                <input type="checkbox" id="fresa" name="sabor" value="fresa"></input>
+            </div>
+            <div class="option">
+                <label for="sabor">Chocolate</label>
+                <input type="checkbox" id="chocolate" name="sabor" value="chocolate"></input>
+            </div>
+            <div class="option">
+                <label for="sabor">Pistacho</label>
+                <input type="checkbox" id="pistacho" name="sabor" value="pistacho"></input>
+            </div>
+        </div>
+
+        <div>
+            <label for="comentario">Comentario:</label>
+            <textarea name="comentario" id="comentario" placeholder="Escribe tu comentario"></textarea>
+        </div>
+
+        <div class="sendBtn">
+            <button class="btn" type="submit">Enviar</button>
+            <!-- <button class="btn" id="alerta" onclick="alert('Gracias')">Alerta</button> -->
+            <button class="btn" id="alerta">Alerta</button>
+
+        </div>
+    </form>
+
+    <script src="scritp.js"></script>
+
+    <!-- <script>
+        const botonAlerta = document.getElementById('alerta')
+
+        botonAlerta.addEventListener('click', function(event){
+            event.preventDefault();
+            alert('Has hecho click');
+        });
+    </script> -->
+
+</body>
+
+</html>
